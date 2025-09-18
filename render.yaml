@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: footybot-backend
+    runtime: java
+    buildCommand: "mvn clean install"
+    startCommand: "java -jar target/backend-0.0.1-SNAPSHOT.jar"
